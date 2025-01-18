@@ -1,0 +1,1 @@
+RaySystem 选择 Obsidian，将其作为外部依赖纳入到系统中。在 RaySystem 中，Obsidian 的作用为**所有文本信息的交互载体**。
