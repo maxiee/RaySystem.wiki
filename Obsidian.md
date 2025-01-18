@@ -1,1 +1,50 @@
 RaySystem 选择 Obsidian，将其作为外部依赖纳入到系统中。在 RaySystem 中，Obsidian 的作用为**所有文本信息的交互载体**。
+
+---
+
+## Obsidian 目录结构
+
+- 998.模板：存放所有的模板文件
+
+## Obsidian 模板
+
+### 页面类型
+
+在笔记 frontmatter 中，type 字段用于标识笔记的类型。
+
+| 类型 | 描述 |
+| --- | --- |
+| web-bookmark | 网页书签 |
+
+### 网页
+
+```markdown
+---
+type: web-bookmark
+name: "{{title}}"
+url: 
+description: 
+site: 
+user: 
+tags: 
+date: "{{date}}"
+md: 
+html:
+---
+```
+
+字段说明：
+
+| 字段 | 描述 | 示例
+| --- | --- | --- |
+| type | 笔记类型 | `web-bookmark` |
+| name | 网页标题 | `"“把学历改成高中后，我终于找到了工作”"` |
+| url | 网页链接 | URL |
+| description | 网页描述 | 网页摘要 |
+| site | 网页站点 | `"[[mp.weixin.qq.com]]"`<br>到站点的双链 |
+| user | 网页作者 | 实际未用到 |
+| tags | 网页标签 | `#标签1 #标签2` |
+| date | 网页日期 | `2021-01-01` |
+| md | 网页 Markdown | 实际未用到 |
+| html | 网页 HTML | 实际未用到 |
+| 正文 | 网页正文 | 网页摘要 |    
