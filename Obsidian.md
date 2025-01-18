@@ -16,7 +16,9 @@ RaySystem 选择 Obsidian，将其作为外部依赖纳入到系统中。在 Ray
 | --- | --- |
 | web-bookmark | 网页书签 |
 
-### 网页
+### 网页书签
+
+已废弃，对应老版 RaySystem 的网页书签。在老版 RaySystem 中，如果点击收藏，会在 Obsidian 同步创建一个网页书签。网页书签的 frontmatter 如下：
 
 ```markdown
 ---
