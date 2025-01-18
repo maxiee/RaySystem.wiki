@@ -5,6 +5,7 @@ RaySystem 选择 Obsidian，将其作为外部依赖纳入到系统中。在 Ray
 ## Obsidian 目录结构
 
 - 998.模板：存放所有的模板文件
+- Clippings：存放所有的网页剪藏内容
 
 ## Obsidian 模板
 
